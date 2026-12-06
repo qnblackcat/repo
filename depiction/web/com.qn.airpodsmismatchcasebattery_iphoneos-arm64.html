@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html class="tinted" style="--tint-light: #c7e9e5; --tint-dark: #274e4d; --accent: #63c9a8; --accent-text: #14304A;">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, user-scalable=0">
+    <title>AirPodsMismatchCaseBattery</title>
+    <link rel="stylesheet" type="text/css" href="../../web/index.css?v=6eb28d57">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png?v=6eb28d57">
+    <link rel="apple-touch-icon" href="../../CydiaIcon@3x.png?v=6eb28d57">
+    <style>a, .tint, .table-btn:after {color: } .active {color: ;border-bottom: 2px solid ;}</style>
+    <script src="../../web/index.js?v=6eb28d57"></script>
+    <meta name="description" content="A package by Qn for iOS 16.0 or later.">
+    <meta property="og:title" content="AirPodsMismatchCaseBattery">
+    <meta property="og:description" content="A package by Qn for iOS 16.0 or later.">
+    <meta property="og:image" content="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AirPodsMismatchCaseBattery">
+    <meta name="twitter:description" content="A package by Qn for iOS 16.0 or later.">
+    <meta name="twitter:image" content="https://qnblackcat.github.io/repo/assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/banner.png">
+    <meta name="theme-color" content="">
+</head>
+<body>
+    <div class="body">
+        <a href="../../" class="repo_back" aria-label="Back to Qn_ repo"><span class="repo_back_arrow">←</span> Qn<span class="cursor">_</span></a>
+        <div style="background-image: url(../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/banner.png)" class="banner_underlay"></div>
+        <div class="package package_head">
+            <img src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/icon.png">
+            <div class="package_info">
+                <h1 class="package_name">AirPodsMismatchCaseBattery</h1>
+                <p class="package_caption">Qn</p>
+            </div>
+        </div>
+        <div class="nav">
+            <div class="nav_btn active tweak_info_btn" onclick="swap('.changelog','.tweak_info');">Details</div>
+            <div class="nav_btn changelog_btn" onclick="swap('.tweak_info','.changelog');">Changelog</div>
+        </div>
+        <div class="tweak_info">
+            <section class="section">
+                <div class="scroll_view"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/1.jpg"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/2.jpg"></div>
+                <div class="md_view">
+                    <p><h1>AirPodsMismatchCaseBattery</h1>
+<p>Shows the <strong>AirPods Pro 2 charging case battery</strong> (even with the lid closed) for a set whose earbuds and case do not match, so iOS reports <strong>&quot;Mismatch&quot;</strong> or <strong>&quot;Setup Incomplete&quot;</strong> and hides the case percentage.</p>
+<ul>
+<li>The &quot;AirPods Case&quot; entry appears in the <strong>Battery widget</strong>, with the lid open or closed, and follows charging state changes within a second or so.</li>
+<li>The <strong>Settings &gt; Bluetooth &gt; AirPods</strong> page shows the case battery again while an earbud is out of the case.</li>
+<li>Works for sets where one earbud was replaced, or the case and earbuds were bought separately. A genuine matched set does not need it.</li>
+</ul>
+<h2>Why this tweak exists</h2>
+<p><strong>Symptom:</strong> after you buy used AirPods from someone else, or pair the case with a different single earbud, you may get an <strong>&quot;AirPods Mismatch&quot;</strong> or <strong>&quot;AirPods Setup Incomplete&quot;</strong> error when pairing with your iPhone. From then on the AirPods stop reporting their battery to the iPhone, and the case percentage no longer shows in the widget or in Settings.</p>
+<p><strong>What is going on:</strong> the case constantly broadcasts its own battery level over Bluetooth, locked with a key that only the original set of earbuds and case share. The iPhone unlocks it with that key, which is why a genuine set shows the case percentage even with the lid closed.</p>
+<p>With a mismatched set the iPhone still has the key and still receives the broadcast, but cannot tell that the broadcast comes from your case (the case changes its Bluetooth address every ~15-20 minutes), so it throws the data away.</p>
+<p><strong>What the tweak does:</strong> it tells the iPhone which case the broadcast belongs to. The iPhone then unlocks and shows the percentage as it normally would. The percentage always comes from the case's own broadcast; the tweak never makes up a value.</p>
+<p>The full reverse-engineering notes (call paths, logs, dead ends) are in <a href="assets/RESEARCH.md">assets/RESEARCH.md</a>.</p>
+<h2>Compatibility and testing</h2>
+<p>The tweak works best on <strong>iOS 16.3.1 and 17.1.1</strong>, the builds it was written against. Other iOS versions have <strong>not been confirmed on a real device</strong>: the tweak looks for the <code>bluetoothd</code> functions it needs and hooks nothing if it cannot identify them with certainty, so an untested version will most likely just do nothing, but it may not work as described.</p>
+<p>It has only been tested with <strong>AirPods Pro 2 (Lightning case)</strong>. The USB-C case and other AirPods models are untested.</p>
+<p>If something does not work, please open an issue and attach the <code>bluetoothd</code> binary of your device in <code>/usr/sbin/bluetoothd</code>.</p>
+</p>
+                </div>
+            </section>
+            <section class="section">
+                <h3 class="section_title">ℹ️ Information</h3>
+                <div class="table">
+                    <div class="cell">
+                        <div class="title">Developer</div>
+                        <div class="text">Qn</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Version</div>
+                        <div class="text">1.0.0</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Bundle ID</div>
+                        <div class="text mono">com.qn.airpodsmismatchcasebattery</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Compatibility</div>
+                        <div class="text">iOS 16.0 or later</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Section</div>
+                        <div class="text">Tweaks</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="changelog">
+            <section class="section">
+                <div class="changelog_entry">
+                <h4>1.0.0</h4>
+                <div class="md_view"><ul>
+<li>Initial release.</li>
+</ul>
+</div>
+            </div>
+            </section>
+        </div>
+        <div class="caption center footer"><p class="footer_terminal">~ $ last build: 06/12/2026 · 55 tweaks<span class="cursor">_</span></p><p class="footer_credit">Made with ❤️ by Qn · Powered by <a href="https://github.com/Shugabuga/Silica">Silica</a></p></div>
+    </div>
+</body>
+<script>externalize()</script>
+</html>
