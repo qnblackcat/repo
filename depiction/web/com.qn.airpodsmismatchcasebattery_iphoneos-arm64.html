@@ -36,7 +36,7 @@
         </div>
         <div class="tweak_info">
             <section class="section">
-                <div class="scroll_view"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/1.jpg"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/2.jpg"></div>
+                <div class="scroll_view"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/1.jpg"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/2.jpg"><img class="img_card" src="../../assets/com.qn.airpodsmismatchcasebattery_iphoneos-arm64/screenshot/3.jpg"></div>
                 <div class="md_view">
                     <p><h1>AirPodsMismatchCaseBattery</h1>
 <p>Shows the <strong>AirPods Pro 2 charging case battery</strong> (even with the lid closed) for a set whose earbuds and case do not match, so iOS reports <strong>&quot;Mismatch&quot;</strong> or <strong>&quot;Setup Incomplete&quot;</strong> and hides the case percentage.</p>
@@ -50,7 +50,6 @@
 <p><strong>What is going on:</strong> the case constantly broadcasts its own battery level over Bluetooth, locked with a key that only the original set of earbuds and case share. The iPhone unlocks it with that key, which is why a genuine set shows the case percentage even with the lid closed.</p>
 <p>With a mismatched set the iPhone still has the key and still receives the broadcast, but cannot tell that the broadcast comes from your case (the case changes its Bluetooth address every ~15-20 minutes), so it throws the data away.</p>
 <p><strong>What the tweak does:</strong> it tells the iPhone which case the broadcast belongs to. The iPhone then unlocks and shows the percentage as it normally would. The percentage always comes from the case's own broadcast; the tweak never makes up a value.</p>
-<p>The full reverse-engineering notes (call paths, logs, dead ends) are in <a href="assets/RESEARCH.md">assets/RESEARCH.md</a>.</p>
 <h2>Compatibility and testing</h2>
 <p>The tweak works best on <strong>iOS 16.3.1 and 17.1.1</strong>, the builds it was written against. Other iOS versions have <strong>not been confirmed on a real device</strong>: the tweak looks for the <code>bluetoothd</code> functions it needs and hooks nothing if it cannot identify them with certainty, so an untested version will most likely just do nothing, but it may not work as described.</p>
 <p>It has only been tested with <strong>AirPods Pro 2 (Lightning case)</strong>. The USB-C case and other AirPods models are untested.</p>

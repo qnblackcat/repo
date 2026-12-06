@@ -720,15 +720,6 @@ a {
 .md_view h1, .md_view h2, .md_view h3, .md_view h4, .md_view h5, .md_view h6 {
     margin: 18px 0 8px;
     line-height: 1.25;
-    overflow-wrap: anywhere;
-}
-
-.md_view h1 {
-    font-size: 20px;
-}
-
-.md_view h2 {
-    font-size: 17px;
 }
 
 .md_view ul, .md_view ol {

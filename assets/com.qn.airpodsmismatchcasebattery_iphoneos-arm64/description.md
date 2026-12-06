@@ -16,8 +16,6 @@ With a mismatched set the iPhone still has the key and still receives the broadc
 
 **What the tweak does:** it tells the iPhone which case the broadcast belongs to. The iPhone then unlocks and shows the percentage as it normally would. The percentage always comes from the case's own broadcast; the tweak never makes up a value.
 
-The full reverse-engineering notes (call paths, logs, dead ends) are in [assets/RESEARCH.md](assets/RESEARCH.md).
-
 ## Compatibility and testing
 
 The tweak works best on **iOS 16.3.1 and 17.1.1**, the builds it was written against. Other iOS versions have **not been confirmed on a real device**: the tweak looks for the `bluetoothd` functions it needs and hooks nothing if it cannot identify them with certainty, so an untested version will most likely just do nothing, but it may not work as described.
