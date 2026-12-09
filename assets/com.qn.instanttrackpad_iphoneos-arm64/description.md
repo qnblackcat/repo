@@ -1,0 +1,2 @@
+- Enter and exit the keyboard trackpad instantly, without delay
+- No options to configure
