@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html class="tinted" style="--tint-light: #ccd0ed; --tint-dark: #2d3356; --accent: #7870c6; --accent-text: #FFFFFF;">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, user-scalable=0">
+    <title>ReProvision Reborn… Again</title>
+    <link rel="stylesheet" type="text/css" href="../../web/index.css?v=e2824772">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png?v=e2824772">
+    <link rel="apple-touch-icon" href="../../CydiaIcon@3x.png?v=e2824772">
+    <style>a, .tint, .table-btn:after {color: } .active {color: ;border-bottom: 2px solid ;}</style>
+    <script src="../../web/index.js?v=e2824772"></script>
+    <meta name="description" content="A package by Soh Satoh, Matt Clarke for iOS 11.0 or later.">
+    <meta property="og:title" content="ReProvision Reborn… Again">
+    <meta property="og:description" content="A package by Soh Satoh, Matt Clarke for iOS 11.0 or later.">
+    <meta property="og:image" content="../../assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm/banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ReProvision Reborn… Again">
+    <meta name="twitter:description" content="A package by Soh Satoh, Matt Clarke for iOS 11.0 or later.">
+    <meta name="twitter:image" content="https://qnblackcat.github.io/repo/assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm/banner.png">
+    <meta name="theme-color" content="">
+</head>
+<body>
+    <div class="body">
+        <a href="../../" class="repo_back" aria-label="Back to Qn_ repo"><span class="repo_back_arrow">←</span> Qn<span class="cursor">_</span></a>
+        <div style="background-image: url(../../assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm/banner.png)" class="banner_underlay"></div>
+        <div class="package package_head">
+            <img src="../../assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm/icon.png">
+            <div class="package_info">
+                <h1 class="package_name">ReProvision Reborn… Again</h1>
+                <p class="package_caption">Soh Satoh, Matt Clarke</p>
+            </div>
+        </div>
+        <div class="nav">
+            <div class="nav_btn active tweak_info_btn" onclick="swap('.changelog','.tweak_info');">Details</div>
+            <div class="nav_btn changelog_btn" onclick="swap('.tweak_info','.changelog');">Changelog</div>
+        </div>
+        <div class="tweak_info">
+            <section class="section">
+                <div class="scroll_view"><img class="img_card" src="../../assets/com.yourepo.b4db1r3r3p0.reprovisionrebornagain_iphoneos-arm/screenshot/1.jpg"></div>
+                <div class="md_view">
+                    <p><h2>ReProvision Reborn… Again</h2>
+<p>Re-sign applications on your device.</p>
+<p>This project aims at making it easier to (re-)sign iOS and Apple Watch applications on a <strong>jailbroken</strong> iOS device, allowing users to avoid the 7-day limit of free certificates associated with their normal Apple account.</p>
+<h3>Maintenance status</h3>
+<p>As of 2026, this fork is maintained with a conservative scope. The current focus is iOS support on jailbroken devices, issue triage, security-sensitive review, and compatibility fixes that can be verified by maintainers or contributors. Compatibility should be verified before assuming support for a specific iOS version, device, or jailbreak environment.</p>
+<p><strong>ReProvision Reborn… Again</strong> is the rootless iOS 15+ compatibility release maintained by <strong>b4db1r3</strong>, with credit retained for the original ReProvision and ReProvision Reborn developers.</p>
+<p>tvOS and macOS are not a current maintenance focus for this fork. Changes in those areas may be accepted if they are well-tested, but users should not assume active support for those platforms.</p>
+<p>See <a href="https://github.com/qnblackcat/ReProvision-Reborn-Again/blob/HEAD/MAINTENANCE.md">MAINTENANCE.md</a> for the current maintenance scope and triage policy.</p>
+<h2>Notes</h2>
+<p><a href="https://github.com/Matchstic/ReProvision">The original project, ReProvision</a>, reached end of life after Apple changed its application-provisioning services. This fork continues the project for modern jailbroken iOS environments.</p>
+<p>Although this is an attempt at resurrecting the project, I ask that you <strong>do not bother</strong> the original developer about specific updates made to <strong>this</strong> fork, since they're no longer behind the project.</p>
+<h3>Support</h3>
+<p>Attempting to maintain this fork comes at the cost of &quot;dropping&quot; tvOS and macOS support, since other viable options, such as <a href="https://github.com/rileytestut/AltStore">AltStore</a> and AltDeploy are available for their respective platforms; the main focus of this fork is iOS.</p>
+<p>Furthermore, while re-distribution of this software is allowed, support for modified versions of this software will not be provided.</p>
+<h3>Account Handling</h3>
+<p>Like most provisioning software, ReProvision supports free and paid development Apple accounts. While credentials are stored in the device's Keychain for subsequent re-use, they're only sent to Apple's iTunes Connect API for authentication.</p>
+<h3>Security-sensitive areas</h3>
+<p>This project handles several security-sensitive workflows, including Apple account authentication, Keychain-stored credentials, provisioning API calls, code signing, URL scheme IPA installation, and the background signing daemon.</p>
+<p>Changes touching these areas should be reviewed carefully and tested against the relevant signing and installation flows. The project does not claim compatibility with untested Apple service changes or platform updates.</p>
+<h3>AltStore vs ReProvision</h3>
+<p>This fork of ReProvision uses the same techniques that AltStore uses to tackle provisioning, and by no means should be considered as a competitor.</p>
+<h3>Contributing</h3>
+<p>Pull requests that add a focused feature, fix a reproducible bug, improve compatibility, or harden security-sensitive behavior are welcome. Check out the <a href="https://github.com/qnblackcat/ReProvision-Reborn-Again/blob/HEAD/CONTRIBUTING.md">contributing guidelines</a> for further information.</p>
+<h2>Building</h2>
+<p>As long as you have standard libraries for Xcode projects, the only dependencies you need are <a href="https://github.com/CocoaPods/CocoaPods">CocoaPods</a>, <a href="https://git-scm.com/downloads">Git</a>, and <a href="https://github.com/Matchstic/iOSOpenDev.git">iOSOpenDev</a>. You can build the project with 3 simple steps</p>
+<ol>
+<li><code>git clone https://github.com/bb91z/ReProvision-Reborn-Again.git</code></li>
+<li><code>pod install</code> in the project's root directory</li>
+<li>Open <code>ReProvision.xcworkspace</code>, and roll from there</li>
+</ol>
+<p>For jailbreak packages, <code>THEOS=... Scripts/build-rootless.sh</code> builds the rootless (<code>/var/jb</code>) <code>.deb</code>, and <code>THEOS=... Scripts/build-roothide.sh</code> additionally repackages the same binaries as a roothide (<code>iphoneos-arm64e</code>) <code>.deb</code>. Both land in <code>iOS/CydiaPackages</code>.</p>
+<h2>License and Third-Party Libraries</h2>
+<p>Licensed under the AGPLv3 license. Included third-party libraries are listed and credited in the <a href="https://github.com/qnblackcat/ReProvision-Reborn-Again/blob/HEAD/iOS/HTML/openSourceLicenses.html">open-source notices</a>.</p>
+<p>The software, ReProvision Reborn (and by extension, <code>libReprovision</code> as found in <code>/Shared/</code>), and all consecutive copies of the software, are provided without warranty and AS-IS. <strong>This project is NOT intended for piracy.</strong></p>
+<p>Special thanks to <a href="https://github.com/Matchstic">Matchstic</a> for originally developing ReProvision, and <a href="https://github.com/rileytestut">rileytestut</a> for his amazing work on AltStore.</p>
+</p>
+                </div>
+            </section>
+            <section class="section">
+                <h3 class="section_title">ℹ️ Information</h3>
+                <div class="table">
+                    <div class="cell">
+                        <div class="title">Developer</div>
+                        <div class="text">Soh Satoh, Matt Clarke</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Version</div>
+                        <div class="text">0.8.5</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Bundle ID</div>
+                        <div class="text mono">com.yourepo.b4db1r3r3p0.reprovisionrebornagain</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Compatibility</div>
+                        <div class="text">iOS 11.0 or later</div>
+                    </div>
+                    <div class="cell">
+                        <div class="title">Section</div>
+                        <div class="text">Utilities</div>
+                    </div>
+                </div>
+                <a href="https://github.com/qnblackcat/ReProvision-Reborn-Again" class="table-btn">
+                    <div>View Source Code</div>
+                </a>
+            </section>
+        </div>
+        <div class="changelog">
+            <section class="section">
+                <div class="changelog_entry">
+                <h4>0.8.5</h4>
+                <div class="md_view"><h3>Battery life</h3>
+<ul>
+<li>The daemon now sleeps until <strong>expiry − threshold − 12 h</strong> instead of waking every heartbeat, then checks at your interval until the app is renewed. Far fewer wake-ups, renewal not delayed.<ul>
+<li><em>Example:</em> a 7-day certificate, threshold 2 days, interval 2 h, expiring Sat 12:00. Before, the device woke about 60 times over the first 5 days just to find nothing. Now it sleeps until Thu 00:00, then checks every 2 h until the app is renewed.</li>
+</ul>
+</li>
+<li>If a check is due while offline, it waits for the network (then retries after 5, 15, 30, 60 min) instead of launching and failing.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Checks now run on time while the device sleeps (timer follows the wall clock; wake alarm set 1 s after the due time).</li>
+<li><strong>Force Re-sign</strong> switch in Settings → Advanced now works.</li>
+</ul>
+<h3>Other</h3>
+<ul>
+<li>Background re-sign failing only due to the network no longer shows an Error notification; after 3 failures you get one <strong>No Network</strong> notification.</li>
+</ul>
+<h3>Note</h3>
+<ul>
+<li>Open ReProvision once after updating so it can tell the daemon when your apps expire.</li>
+</ul>
+</div>
+            </div>
+            </section>
+        </div>
+        <div class="caption center footer"><p class="footer_terminal">~ $ last build: 11/12/2026 · 57 tweaks<span class="cursor">_</span></p><p class="footer_credit">Made with ❤️ by Qn · Powered by <a href="https://github.com/Shugabuga/Silica">Silica</a></p></div>
+    </div>
+</body>
+<script>externalize()</script>
+</html>
