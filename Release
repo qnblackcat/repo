@@ -8,5 +8,5 @@ Components: main
 Description: Rootless & roothide ports of useful tweaks, maintained by Qn
 
 SHA256:
- 81eda91ef1c8512faca3a2ac0f1ef1b9ccb014d993ffbdebdb7e26c8c071448f 30045 Packages.bz2
- 3bbc7b81341232f42268609bd8db1cef149e024c7868f4dc32d0a98075c85d04 29928 Packages.xz
+ 57323dd25f1d0b63645e10c371f9d16b399755d918aaeea1b11bfa9388b1ed66 30458 Packages.bz2
+ e6fe88a03ee4a32d53c9169257e2425b01e2be354f99692347aa102c335340eb 30404 Packages.xz
